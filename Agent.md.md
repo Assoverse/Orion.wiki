@@ -1,6 +1,4 @@
 
-  ![orion logo](https://github.com/Assoverse/Orion/blob/80fafcb31f9a74633d7186c26ac6ac481ef7dfd5/assets/Orion-logo_nobg.png)
-
 
 # Node Agent
 
